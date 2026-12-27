@@ -1,0 +1,29 @@
+{
+  "metrics": {
+    "success_rate": {"higher_is_better": true, "unit": "%"},
+    "collision_rate": {"higher_is_better": false, "unit": "%"}
+  },
+  "comparisons": [
+    {
+      "dataset": "easy",
+      "metric": "success_rate",
+      "baseline": "baseline",
+      "candidate": "method_b",
+      "claimed_gain": 0.05
+    },
+    {
+      "dataset": "hard",
+      "metric": "success_rate",
+      "baseline": "baseline",
+      "candidate": "method_b",
+      "claimed_gain": 0.25
+    },
+    {
+      "dataset": "easy",
+      "metric": "collision_rate",
+      "baseline": "baseline",
+      "candidate": "method_b",
+      "claimed_gain": -0.03
+    }
+  ]
+}

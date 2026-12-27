@@ -1,0 +1,4 @@
+interface:
+  display_name: "RunLens"
+  short_description: "Audit multi-seed experiment results and claimed gains"
+  default_prompt: "Use $run-lens to audit my multi-seed experiment results, check claimed gains with 95% confidence intervals, and produce a publication-ready table."
